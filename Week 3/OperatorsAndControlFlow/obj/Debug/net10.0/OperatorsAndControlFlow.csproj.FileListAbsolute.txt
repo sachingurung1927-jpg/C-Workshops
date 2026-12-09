@@ -1,0 +1,14 @@
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.deps.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.runtimeconfig.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/refint/OperatorsAndControlFlow.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/ref/OperatorsAndControlFlow.dll

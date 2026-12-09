@@ -1,0 +1,14 @@
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.deps.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.runtimeconfig.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/refint/ClassObjectMethods.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 4/ClassObjectMethods/obj/Debug/net10.0/ref/ClassObjectMethods.dll

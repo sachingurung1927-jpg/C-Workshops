@@ -1,0 +1,14 @@
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/bin/Debug/net10.0/VariablesAndDatatypes
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/bin/Debug/net10.0/VariablesAndDatatypes.deps.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/bin/Debug/net10.0/VariablesAndDatatypes.runtimeconfig.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/bin/Debug/net10.0/VariablesAndDatatypes.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/bin/Debug/net10.0/VariablesAndDatatypes.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/refint/VariablesAndDatatypes.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/VariablesAndDatatypes.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 2/VariablesAndDatatypes/obj/Debug/net10.0/ref/VariablesAndDatatypes.dll

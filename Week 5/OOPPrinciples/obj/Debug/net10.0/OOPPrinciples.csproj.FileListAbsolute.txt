@@ -1,0 +1,14 @@
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.deps.json
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.runtimeconfig.json
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.dll
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.pdb
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.dll
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/refint/OOPPrinciples.dll
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.pdb
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/Week 5/OOPPrinciples/obj/Debug/net10.0/ref/OOPPrinciples.dll

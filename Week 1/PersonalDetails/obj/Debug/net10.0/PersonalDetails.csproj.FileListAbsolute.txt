@@ -1,0 +1,14 @@
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/bin/Debug/net10.0/PersonalDetails
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/bin/Debug/net10.0/PersonalDetails.deps.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/bin/Debug/net10.0/PersonalDetails.runtimeconfig.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/bin/Debug/net10.0/PersonalDetails.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/bin/Debug/net10.0/PersonalDetails.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/refint/PersonalDetails.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/PersonalDetails.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 1/PersonalDetails/obj/Debug/net10.0/ref/PersonalDetails.dll
