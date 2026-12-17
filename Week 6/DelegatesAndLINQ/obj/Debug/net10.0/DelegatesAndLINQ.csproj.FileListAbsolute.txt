@@ -1,0 +1,15 @@
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.deps.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.runtimeconfig.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfoInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfo.cs
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.sourcelink.json
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/refint/DelegatesAndLINQ.dll
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.genruntimeconfig.cache
+/Users/sachingurung/Documents/AD/C# Workshops/Week 6/DelegatesAndLINQ/obj/Debug/net10.0/ref/DelegatesAndLINQ.dll
